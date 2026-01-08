@@ -637,5 +637,3 @@ MIT © 2025 Felipe Giraldi
 
 **Built  by Felipe Giraldi** | Santiago, Chile 🇨🇱
 
-Para demostración educativa de principios de **Clean Architecture** y **Sistemas RAG**.
-
