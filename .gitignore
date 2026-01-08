@@ -1,0 +1,25 @@
+# Python standard
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.env_folder/
+
+# Environment Variables (IMPORTANT: Never commit keys)
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local Database (LanceDB stores data here)
+data/
+*.lance/
+
+# OS generated files
+.DS_Store
+Thumbs.db
